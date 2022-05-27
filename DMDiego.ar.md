@@ -23,8 +23,9 @@ _consultas a_  dmdiegoar@gmail.com
 ***
 
 
-[DER](https://github.com/dmdiegoar/portfolio-BackEnd/blob/master/UML-ap.pdf)
+[DER](https://github.com/dmdiegoar/portfolio-BackEnd/blob/master/BASEDEDATOS/der.pdf)
 
+![DER](https://github.com/dmdiegoar/portfolio-BackEnd/blob/master/BASEDEDATOS/der.png)
 
 ***
 
