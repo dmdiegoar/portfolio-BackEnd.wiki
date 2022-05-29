@@ -10,8 +10,8 @@ Acceso a la aplicación:
 
 La visualización del portafolio es libre. Para habilitar las funciones de edición es necesario autenticarse desde el botón "EDITAR".
 
-`USUARIO:   `
-`CONTRASEÑA:   `
+`USUARIO: dmdiegoar  `
+`CONTRASEÑA: yoprogramo   `
 
 _consultas a_  dmdiegoar@gmail.com
 
