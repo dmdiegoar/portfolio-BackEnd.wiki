@@ -42,4 +42,5 @@ _consultas a_  dmdiegoar@gmail.com
 * Implementar funcionalidad al botón para cambiar el banner.
 * Validación de datos en los formularios desde el front.
 * Incorporar un campo en la entidad proyectos y experiencia con el link al github de los proyectos realizados.
+* Securizar el portfolio web implementando JWT
 * Mejoras al diseño responsive.
