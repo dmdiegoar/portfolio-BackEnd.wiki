@@ -37,7 +37,9 @@ _consultas a_  dmdiegoar@gmail.com
 # Futuras implementaciones
 
 * Mejoras en el modal de inicio de sesión:
-> corrección del título y nombre de los campos, cierre automático con login exitoso
+>      corrección del título y etiqueta de los campos, cierre automático con login exitoso
 
 * Implementar funcionalidad al botón para cambiar el banner.
-* 
+* Validación de datos en los formularios desde el front.
+* Incorporar un campo en la entidad proyectos y experiencia con el link al github de los proyectos realizados.
+* Mejoras al diseño responsive.
