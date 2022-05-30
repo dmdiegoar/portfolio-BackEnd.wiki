@@ -30,3 +30,13 @@ _consultas a_  dmdiegoar@gmail.com
 ***
 
 [Maqueta](https://github.com/dmdiegoar/Portfoliodm/tree/master/maqueta)
+
+
+
+***
+# Futuras implementaciones
+
+* Mejoras en el modal de inicio de sesión:
+
+* Implementar funcionalidad al botón para cambiar el banner.
+* 
