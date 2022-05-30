@@ -37,6 +37,7 @@ _consultas a_  dmdiegoar@gmail.com
 # Futuras implementaciones
 
 * Mejoras en el modal de inicio de sesión:
+> corrección del título y nombre de los campos, cierre automático con login exitoso
 
 * Implementar funcionalidad al botón para cambiar el banner.
 * 
